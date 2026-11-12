@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "org.kde.plasma.systemtemps",
+        "Name": "CPU & GPU Temperature",
+        "Description": "CPU and GPU temperatures stacked in the panel (Intel/AMD CPUs, NVIDIA/AMD GPUs)",
+        "Icon": "temperature-normal",
+        "Category": "System Information",
+        "Authors": [{ "Name": "Andrey Malakhovsky" }],
+        "License": "GPL-3.0-or-later",
+        "Website": "https://github.com/amalakhovsky/plasma-system-temps",
+        "EnabledByDefault": true,
+        "Version": "1.1"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

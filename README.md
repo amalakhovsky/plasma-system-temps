@@ -12,6 +12,8 @@ taking up about as much room as a clock.
   `amdgpu` driver. The GPU line disappears when there is no supported GPU, e.g. on
   Intel integrated graphics.
 - °C or °F (automatic from your locale, or set it), configurable update interval.
+- A reading turns yellow above 80 °C and red above 90 °C (your colour scheme's warning
+  and error colours; both thresholds are adjustable in the widget settings).
 
 ## Install
 

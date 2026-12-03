@@ -7,5 +7,8 @@
     <!-- auto (from the system locale) | celsius | fahrenheit -->
     <entry name="tempUnit" type="String"><default>auto</default></entry>
     <entry name="intervalSeconds" type="Int"><default>5</default></entry>
+    <!-- colour thresholds, always in °C: above warn = warning colour, above crit = error colour -->
+    <entry name="warnCelsius" type="Int"><default>80</default></entry>
+    <entry name="critCelsius" type="Int"><default>90</default></entry>
   </group>
 </kcfg>

@@ -10,7 +10,7 @@
         "License": "GPL-3.0-or-later",
         "Website": "https://github.com/amalakhovsky/plasma-system-temps",
         "EnabledByDefault": true,
-        "Version": "1.1"
+        "Version": "1.2"
     },
     "X-Plasma-API-Minimum-Version": "6.0"
 }
